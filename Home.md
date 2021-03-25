@@ -6,7 +6,10 @@ Viper-IDE is a visual environment for developing and verifying programs in the V
 
 Table of Contents
 
-[TOC]
+- [Installation](https://github.com/viperproject/viper-ide/wiki#installation)
+  - [Installing Viper-IDE with binary packages](https://github.com/viperproject/viper-ide/wiki#installing-viper-ide-with-binary-packages)
+  - [Installing Viper-IDE with package managers](https://github.com/viperproject/viper-ide/wiki#installing-viper-ide-with-package-managers)
+- [Working with Viper-IDE](https://github.com/viperproject/viper-ide/wiki#working-with-viper-ide)
 
 
 
