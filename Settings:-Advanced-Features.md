@@ -8,6 +8,7 @@ This block contains all settings related to debugging the verification
 - **showPartialExecutionTree**: Include the partial execution tree into the state preview. The partial execution tree is useful for understanding the underlying verification process.
 - **compareStates**: Allow the user to directly compare two states. The previews of both states are shown next to each other.
 - **verificationBufferSize**: The buffer size of the channel used for transmitting the verification information in kB.
+
 Default Settings:
 ```
 "viperSettings.advancedFeatures": 
