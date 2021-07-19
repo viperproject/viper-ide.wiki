@@ -5,7 +5,8 @@ This block of settings contains the general preferences.
 - **logLevel**: The verbosity of the output. 1: Default, 2: Info, 3: Verbose, 4: Debug, 5: LowLevelDebug
 - **autoVerifyAfterBackendChange**: Should a restart of the backend trigger an automatic re-verification of the open file?
 - **showProgress**: Use a progress bar to display the progress of running operations. The progress is shown in the status bar.
-- **viperToolsProvider**: A URL pointing to the operation system specific Viper Tools zip-file.
+- **stableViperToolsProvider**: A URL pointing to the operation system specific Viper Tools zip-file that is used in build version `Stable`.
+- **nightlyViperToolsProvider**: A URL pointing to the operation system specific Viper Tools zip-file that is used in build version `Nightly`.
 
 Default Settings:
 ```
@@ -15,10 +16,14 @@ Default Settings:
   "logLevel": 5,
   "autoVerifyAfterBackendChange": true,
   "showProgress": true,
-  "viperToolsProvider": {
-    "windows": "http://viper.ethz.ch/downloads/ViperToolsReleaseWin.zip",
-    "linux": "http://viper.ethz.ch/downloads/ViperToolsReleaseLinux.zip",
-    "mac": "http://viper.ethz.ch/downloads/ViperToolsReleaseMac.zip"
-  }
+  "stableViperToolsProvider": {
+    "windows": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsWin.zip",
+    "linux": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsLinux.zip",
+    "mac": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMac.zip"
+  },
+  "nightlyViperToolsProvider": {
+    "windows": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsWin.zip&include-prereleases",
+    "linux": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsLinux.zip&include-prereleases",
+    "mac": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMac.zip&include-prereleases"
 }
 ```
