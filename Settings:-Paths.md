@@ -1,7 +1,7 @@
 # Settings: Paths
 
 This block of settings groups the paths to the most important external tools. All paths can be specified individually for each operating system. Only the setting that matches the running operating system is used. Alternatively the paths can also be provided as a string.
-- **viperToolsPath**: The path o the Viper Tools folder. If the folder does not exist, it can be created automatically by installing the Viper Tools.
+- **viperToolsPath**: The path of the Viper Tools folder. This path is only used if build version `Local` is set. Otherwise, the Viper Tools will be installed to `<VSCode Installation>/User/globalStorage/viper-admin.viper` where `<VSCode Installation>` corresponds to `~/Library/Application Support/Code` (on macOS), `c:\Users\<user>\AppData\Roaming\Code` (on Windows), and `~/.config/Code` (on Linux).
 - **z3Executable**: The path to the z3 executable.
 - **boogieExecutable**: The path to the boogie executable.
 
@@ -10,9 +10,9 @@ Default Settings:
 "viperSettings.paths": {
   "v": "664a574862b1",
   "viperToolsPath": {
-    "windows": "%ProgramFiles%\\Viper\\",
-    "linux": "/usr/local/Viper",
-    "mac": "/usr/local/Viper"
+    "windows": "%APPDATA%\\Viper\\",
+    "linux": "$HOME/.config/Viper",
+    "mac": "$HOME/Library/Application Support/Viper"
   },
   "z3Executable": {
     "windows": "$viperTools$/z3/bin/z3.exe",
