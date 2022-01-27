@@ -8,7 +8,7 @@ This block of settings groups the paths to the most important external tools. Al
 Default Settings:
 ```
 "viperSettings.paths": {
-  "v": "664a574862b1",
+  "v": "674a514867b1",
   "viperToolsPath": {
     "windows": "%APPDATA%\\Viper\\",
     "linux": "$HOME/.config/Viper",
