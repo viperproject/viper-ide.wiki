@@ -39,7 +39,7 @@ The dependencies are installed to `<VSCode Installation>/User/globalStorage/vipe
 
 Within the `viper-admin.viper` folder, Viper IDE creates subfolders for `Stable` and `Nightly` releases of its dependencies.
 If you do not want to use released versions of the dependencies, you can change the Viper IDE settings to use build version `Local`.
-In this configuration, Viper IDE looks at a fully customizable location for the dependencies. More information can be found [here](https://github.com/viperproject/viper-ide/wiki#Settings:-Paths).
+In this configuration, Viper IDE looks at a fully customizable location for the dependencies. More information can be found [here](https://github.com/viperproject/viper-ide/wiki/Settings:-Paths).
 
 
 ## Working with Viper IDE
