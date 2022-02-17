@@ -5,6 +5,14 @@ This block of settings groups the paths to the most important external tools. Al
 - **z3Executable**: The path to the z3 executable.
 - **boogieExecutable**: The path to the boogie executable.
 
+The Viper Tools usually have the following structure: 
+* ```backends/viperserver.jar``` (alternatively, multiple skinny JARs can be placed in this folder)
+* ```z3/bin/z3.exe``` (used on Windows)
+* ```z3/bin/z3``` (used on Linux and Mac)
+* ```boogie/Binaries/Boogie.exe``` (used on Windows)
+* ```boogie/Binaries/Boogie``` (used on the Mac and Linux)
+* ```resources/**` (additional resources used by Viper IDE, e.g., sound effects)
+
 Default Settings:
 ```
 "viperSettings.paths": {
@@ -23,6 +31,7 @@ Default Settings:
     "windows": "$viperTools$/boogie/Binaries/Boogie.exe",
     "linux": "$viperTools$/boogie/Binaries/Boogie.exe",
     "mac": "$viperTools$/boogie/Binaries/Boogie"
-  }
+  },
+  "sfxPrefix": "$viperTools$/resources/sfx"
 }
 ```
