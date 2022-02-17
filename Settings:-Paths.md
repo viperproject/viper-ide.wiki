@@ -11,7 +11,7 @@ The Viper Tools usually have the following structure:
 * ```z3/bin/z3``` (used on Linux and Mac)
 * ```boogie/Binaries/Boogie.exe``` (used on Windows)
 * ```boogie/Binaries/Boogie``` (used on the Mac and Linux)
-* ```resources/**` (additional resources used by Viper IDE, e.g., sound effects)
+* ```resources/**``` (additional resources used by Viper IDE, e.g., sound effects)
 
 Default Settings:
 ```
