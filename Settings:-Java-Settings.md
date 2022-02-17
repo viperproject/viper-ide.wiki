@@ -8,8 +8,8 @@ Default Settings:
 ```
 "viperSettings.javaSettings": 
 {
-  "v": "664a574862b1",
+  "v": "674a514867b1",
   "javaBinary": "",
-  "customArguments": "-Xmx2048m -Xss16m -cp $backendPaths$"
+  "customArguments": "-Xmx2048m -Xss16m -cp $backendPaths$ -server $mainMethod$"
 }
 ```
