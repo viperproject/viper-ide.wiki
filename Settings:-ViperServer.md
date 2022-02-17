@@ -12,14 +12,14 @@ This block contains all settings related to the ViperServer
 Default Settings:
 ```
 "viperSettings.viperServerSettings": {
-    "v": "674a514862ac",
+    "v": "674a514867b1",
     "serverJars": {
       "windows": "$viperTools$/backends",
       "linux": "$viperTools$/backends",
       "mac": "$viperTools$/backends"
     },
-    "customArguments": "--ideMode $backendSpecificCache$",
-    "backendSpecificCache": false,
+    "customArguments": " $backendSpecificCache$",
+    "backendSpecificCache": true,
     "disableCaching": false,
     "timeout": 5000,
     "viperServerPolicy": "create", 
