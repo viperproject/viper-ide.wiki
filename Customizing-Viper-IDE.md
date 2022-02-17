@@ -46,6 +46,7 @@ The backend named `silicon with infer` has two stages:
 }
 ...
 ```
+```
 Note how the stages interaction is encoded via the `on[EventName]` attributes. This way, `infer` stage is only called if a verification error happens, and after inference is done we call `verify` stage again. Of course, the Viper IDE extension makes sure that we don't get an infinite loop between these stages.
 ```
 
