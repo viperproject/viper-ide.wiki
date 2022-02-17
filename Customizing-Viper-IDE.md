@@ -87,9 +87,9 @@ The following shows how a verification back-end (in this case Silicon) could be 
 ```
 
 # List of all viperSettings
-- **viperServerSettings**: All ViperServer related settings ([more details](Settings:-ViperServer))
-- **verificationBackends**: Description of backends ([more details](Settings:-Verification-Backends))
-- **paths**: Used paths ([more details](Settings:-Paths))
-- **preferences**: General user preferences ([more details](Settings:-Preferences))
-- **javaSettings**: Java related settings ([more details](Settings:-Java-Settings))
-- **advancedFeatures**: Settings concerning the advanced features ([more details](Settings:-Advanced-Features))
+- **viperServerSettings**: All ViperServer related settings ([more details](https://github.com/viperproject/viper-ide/wiki/Settings:-ViperServer))
+- **verificationBackends**: Description of backends ([more details](https://github.com/viperproject/viper-ide/wiki/Settings:-Verification-Backends))
+- **paths**: Used paths ([more details](https://github.com/viperproject/viper-ide/wiki/Settings:-Paths))
+- **preferences**: General user preferences ([more details](https://github.com/viperproject/viper-ide/wiki/Settings:-Preferences))
+- **javaSettings**: Java related settings ([more details](https://github.com/viperproject/viper-ide/wiki/Settings:-Java-Settings))
+- **advancedFeatures**: Settings concerning the advanced features ([more details](https://github.com/viperproject/viper-ide/wiki/Settings:-Advanced-Features))
