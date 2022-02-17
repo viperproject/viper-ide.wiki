@@ -15,52 +15,31 @@ Table of Contents
 
 ## Installation 
 
-Further we assume that Java Runtime Environment is installed and the ```java``` command is accessible in the default environment. Make sure to have Java 8 (preferably with the JavaServer component installed). Both Oracle JDK and OpenJDK are supported. 
+Further we assume that Java Runtime Environment is installed and the ```java``` command is accessible in the default environment. Make sure to have Java 11 64-bit (preferably with the JavaServer component installed). Both Oracle JDK and OpenJDK are supported. 
 
 
 ### Installing Viper IDE with binary packages
 
-This step requires administrative access to your system. 
+1. Install the latest version of Visual Studio Code: https://code.visualstudio.com/Download
 
-1. Unzip the [binary packages archive](http://viper.ethz.ch/downloads/) into a folder named ```Viper``` in the local programs directory on your system:
+2. Run VS Code, open the extensions interface (```View```→```Extensions```), and search for an extension called ```Viper```. After the Viper extension is installed, click ```Enable``` and agree to restart the VS Code application. 
 
-    * On Windows, the files should be unzipped into ```%programfiles%/Viper```, where the prefix is the same as for the VS Code installation. Usually it is set to ```C:\Program Files (x86)``` on a recent Windows distribution. 
+3. Viper IDE will be activated once a ```.vpr``` file is opened.
 
-        For example, if you have an English installation of 64-bit Windows 10, the location will be ```C:\Program Files\Viper```. 
-
-    * On Linux and Mac OS X, the location is ```/usr/local/Viper```. 
-
-
-2. Install the latest version of Visual Studio Code: https://code.visualstudio.com/Download
-
-3. Run VS Code, open the extensions interface (```View```→```Extensions```), and search for an extension called ```Viper```. After the Viper extension is installed, click ```Enable``` and agree to restart the VS Code application. 
-
-4. Viper IDE will be activated once a ```.vpr``` file is opened. 
+4. Viper IDE will ask for permission to download the necessary dependencies.
 
 ```
     If something went wrong, continue reading. 
 ```
 
-Depending on the OS, we assume that the prefix for binary dependencies (```%ViperTools%```) is: 
+The dependencies are installed to `<VSCode Installation>/User/globalStorage/viper-admin.viper`, where `<VSCode Installation>` usually corresponds to:
+- `c:\Users\<user>\AppData\Roaming\Code` on Windows
+- `~/.config/Code` on Linux
+- `~/Library/Application Support/Code` on macOS
 
-1. On Windows, whatever the value of the ```%programfiles%\Viper``` variable is.
-2. On the Mac, ```/usr/local/Viper```.
-3. On Linux, ```/usr/local/Viper```.
-
-The proposed file structure in this location includes the following files: 
-
-* ```%ViperTools%/z3/bin/z3.exe``` (used on Windows)
-* ```%ViperTools%/z3/bin/z3``` (used on Linux and Mac)
-* ```%ViperTools%/boogie/Binaries/Boogie.exe``` (used on Windows)
-* ```%ViperTools%/boogie/Binaries/Boogie``` (used on the Mac and Linux)
-* ```%ViperTools%/backends/*.jar``` (ViperServer's jar files)
-
-
-These paths will be automatically configured when the extension is installed through the VS Code Marketplace. If necessary, you may customize them in the User Settings. 
-
-### Installing Viper IDE with package managers
-
-__TODO:__ document the steps for installing Viper IDE via package management systems. 
+Within the `viper-admin.viper` folder, Viper IDE creates subfolders for `Stable` and `Nightly` releases of its dependencies.
+If you do not want to use released versions of the dependencies, you can change the Viper IDE settings to use build version `Local`.
+In this configuration, Viper IDE looks at a fully customizable location for the dependencies. More information can be found [here](Settings:-Paths).
 
 
 ## Working with Viper IDE
