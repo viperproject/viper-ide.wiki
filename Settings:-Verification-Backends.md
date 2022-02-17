@@ -14,6 +14,7 @@ This block contains a list of verification backend specifications. By default th
   - **onParsingError**: the name of the follow-up stage in case of a parsing error
   - **onTypeCheckingError**: the name of the follow-up stage in case of a type checking error
   - **onVerificationError**: the name of the follow-up stage in case of a verification error
+  - **onSuccess**: The name of the stage to start in case of a success
   - **stoppingTimeout**: After `timeout` milliseconds the viperServer is expeted to have terminated
 
 Default Settings:
