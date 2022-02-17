@@ -13,7 +13,7 @@ Default Settings:
 ```
 "viperSettings.advancedFeatures": 
 {
-  "v": "664a574862b1",
+  "v": "674a514867b1",
   "enabled": false,
   "showSymbolicState": false,
   "simpleMode": true,
