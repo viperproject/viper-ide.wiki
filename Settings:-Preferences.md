@@ -11,11 +11,12 @@ This block of settings contains the general preferences.
 Default Settings:
 ```
 "viperSettings.preferences": {
-  "v": "664a574862b1",
+  "v": "674a514867b1",
   "autoSave": true,
-  "logLevel": 5,
+  "logLevel": 3,
   "autoVerifyAfterBackendChange": true,
   "showProgress": true,
+  "enableSoundEffects": false,
   "stableViperToolsProvider": {
     "windows": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsWin.zip",
     "linux": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsLinux.zip",
