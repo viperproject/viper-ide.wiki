@@ -32,7 +32,7 @@ Default Settings:
         "name": "verify",
         "isVerification": true,
         "mainMethod": "viper.silicon.SiliconRunner",
-        "customArguments": "--ideMode --z3Exe $z3Exe$ $disableCaching$ $fileToVerify$"
+        "customArguments": "--z3Exe $z3Exe$ $disableCaching$ $fileToVerify$"
       }
     ],
     "stoppingTimeout": 5000
@@ -49,7 +49,7 @@ Default Settings:
         "name": "verify",
         "isVerification": true,
         "mainMethod": "viper.carbon.Carbon",
-        "customArguments": "--ideMode --z3Exe $z3Exe$ --boogieExe $boogieExe$ $disableCaching$ $fileToVerify$"
+        "customArguments": "--z3Exe $z3Exe$ --boogieExe $boogieExe$ $disableCaching$ $fileToVerify$"
       }
     ],
     "stoppingTimeout": 5000
