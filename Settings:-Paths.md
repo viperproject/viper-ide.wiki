@@ -18,9 +18,9 @@ Default Settings:
 "viperSettings.paths": {
   "v": "674a514867b1",
   "viperToolsPath": {
-    "windows": "%APPDATA%\\Viper\\",
-    "linux": "$HOME/.config/Viper",
-    "mac": "$HOME/Library/Application Support/Viper"
+    "windows": "%APPDATA%\\Roaming\\Code\\User\\globalStorage\\viper-admin.viper\\Local\\ViperTools",
+    "linux": "$HOME/.config/Code/User/globalStorage/viper-admin.viper/Local/ViperTools",
+    "mac": "$HOME/Library/Application Support/Code/User/globalStorage/viper-admin.viper/Local/ViperTools"
   },
   "z3Executable": {
     "windows": "$viperTools$/z3/bin/z3.exe",
