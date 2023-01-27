@@ -10,6 +10,6 @@ Default Settings:
 {
   "v": "674a514867b1",
   "javaBinary": "",
-  "customArguments": "-Xmx2048m -Xss16m -cp $backendPaths$ -server $mainMethod$"
+  "customArguments": "-Xmx2048m -Xss128m -cp $backendPaths$ -server $mainMethod$"
 }
 ```
