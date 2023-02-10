@@ -1,7 +1,7 @@
 # Settings: Preferences
 
 This block of settings contains the general preferences.
-- **autoSave**: Enable the automatic saving of a modified viper file.
+- ~~**autoSave**: Enable the automatic saving of a modified viper file.~~ **Deprecated and will be remove with the next Viper release. Use [this built-in VSCode functionality](https://code.visualstudio.com/docs/editor/codebasics#_save-auto-save) instead.**
 - **logLevel**: The verbosity of the output. 1: Default, 2: Info, 3: Verbose, 4: Debug, 5: LowLevelDebug
 - **autoVerifyAfterBackendChange**: Should a restart of the backend trigger an automatic re-verification of the open file?
 - **showProgress**: Use a progress bar to display the progress of running operations. The progress is shown in the status bar.
