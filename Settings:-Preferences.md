@@ -20,11 +20,13 @@ Default Settings:
   "stableViperToolsProvider": {
     "windows": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsWin.zip",
     "linux": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsLinux.zip",
-    "mac": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMac.zip"
+    "mac": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMac.zip",
+    "mac_arm": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMacARM.zip"
   },
   "nightlyViperToolsProvider": {
     "windows": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsWin.zip&include-prereleases",
     "linux": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsLinux.zip&include-prereleases",
-    "mac": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMac.zip&include-prereleases"
+    "mac": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMac.zip&include-prereleases",
+    "mac_arm": "github.com/viperproject/viper-ide/releases/latest?asset-name=ViperToolsMacARM.zip&include-prereleases"
 }
 ```
