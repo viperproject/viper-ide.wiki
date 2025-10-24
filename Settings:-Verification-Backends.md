@@ -1,8 +1,8 @@
 # Settings: Verification Backends
 
 This block contains a list of verification backend specifications. By default the backends silicon and carbon are specified.
-- **name**: The name of the backend. Use `silicon` or `carbon` for overwriting the default backends.
-- **type**: The type of the backend: use either `silicon` or `carbon`
+- **name**: The name of the backend. This is the name that appears in the IDE, when switching backends.
+- **type**: The type or class name of the backend: use either `silicon`/`carbon` (for the built-in backends), or `MyClassName` for a custom backend.
 - **paths**: a list of all jar-dependencies.
 - **timeout**: After `timeout` milliseconds the verification is expected to yield no useful result and is terminated.
 - **engine**: The engine to run the backend with: use `ViperServer`
